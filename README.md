@@ -8,3 +8,5 @@ I am Lakshmi Triveni , a B-Tech student passionate about Python , Web Developmen
 * **Python Projects:** Simple Calculator , Number Guessing Game
 * **Web Projects:** Portfolio Website , Responsive Landing Page
 * **AI Project:** Sentiment Analysis using Hugging Face
+
+ https://lakshmitrivenimodukuru255.github.io/Student-Portfolio/
