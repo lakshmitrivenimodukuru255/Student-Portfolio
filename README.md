@@ -1,22 +1,10 @@
-# My Development Portfolio
+# Student  Portfolio💻
+### Welcome to my GitHub Portfolio!😊
 
-Hi,I am a B.Tech Student.
-This is my portfolio website.
 
-## Skills
-- Python
-- HTML
-- CSS
-- AI
+I am Lakshmi Triveni , a B-Tech student passionate about Python , Web Development and AI tools.
 
-## Projects
-- Calculator App (Python)
-- Portfolio Website (Web)
-- Chatbot (AI)
-
-## How to Run
-1. Open index.html in browser
-2. Click on View Projects
-
-## Contact
-Email: lakshmitrivenimodukuru4@gmail.com
+### ⭐ Projects:
+* **Python Projects:** Simple Calculator , Number Guessing Game
+* **Web Projects:** Portfolio Website , Responsive Landing Page
+* **AI Project:** Sentiment Analysis using Hugging Face
